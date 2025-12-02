@@ -1,6 +1,6 @@
-# Learn Hub – MERN Stack Online Learning Platform
+# EduConnect – MERN Stack Learning Platform
 
-Learn Hub is a full-stack educational platform built using the MERN stack (MongoDB, Express.js, React.js, Node.js). It enables students, teachers, and administrators to interact through a secure, scalable, and user-friendly interface. The system supports course discovery, enrollment, video streaming, progress tracking, payments, and certificate generation — all in one place.
+EduConnect is a full-stack educational platform built using the MERN stack (MongoDB, Express.js, React.js, Node.js). It enables students, teachers, and administrators to interact through a secure, scalable, and user-friendly interface. The system supports course discovery, enrollment, video streaming, progress tracking, payments, and certificate generation — all in one place.
 
 ---
 
@@ -29,7 +29,7 @@ Learn Hub is a full-stack educational platform built using the MERN stack (Mongo
 
 
 ## 📦 Folder Structure
-Learn-Hub/
+EduConnect/
 ├── backend/ # Express server, routes, models, controllers
 ├── frontend/ # React client, components, assets 
 ├── README.md # Project overview and setup instructions
@@ -43,7 +43,7 @@ Learn-Hub/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/KSushma-17/Learn-Hub.git
+git clone https://github.com/KSushma-17/EduConnect
 cd C:\Users\HP\OneDrive\Desktop\OnlineLearningPlatform\code
 
 ### 2. Install Dependencies
